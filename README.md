@@ -1,1 +1,1 @@
-👋 Hi, I’m Myungjin Ki
+👋 Hi, I’m Myungjin Ki.
